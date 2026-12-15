@@ -70,7 +70,7 @@
 <h1 id="analytics-suite--nastavení">Analytics Suite – Nastavení</h1>
 
 <blockquote>
-<p>Aktualizace: 30.04.2026</p>
+<p>Aktualizace: 22.10.2026</p>
 </blockquote>
 <p>Modul <strong>Analytics Suite</strong> rozšiřuje možnosti analýzy dat a vizualizace klíčových ukazatelů v prostředí Dynamics 365 Business Central. Pro správné fungování je nutné provést následující nastavení:</p>
 <ul>
@@ -88,23 +88,128 @@
 <li>Dokončete instalaci dle průvodce.
 <img src="media/analytics-suite-app-install2.png" alt="Instalace rozšíření - průvodce"></li>
 </ol>
-<h2 id="nastavení-analytics-suite-v-business-central">Nastavení Analytics Suite v Business Central</h2>
+<p>Spolu s rozšířením <strong>Analytics Suite</strong> se automaticky nainstaluje také závislé rozšíření <strong>Monetization</strong> (Aricoma Systems a.s.), které ověřuje platnost předplatného.</p>
+<div class="NOTE">
+<h5>Note</h5>
+<p>V produkčním prostředí SaaS se při aktivaci modulu a při každém načtení dat ověřuje zakoupené předplatné Analytics Suite. Bez platného předplatného se zobrazí chyba <em>Nemáte zakoupenou sadu Aricoma Analytics Suite. Požadované funkce nelze použít!</em> V prostředí Sandbox a v instalaci On-Premises se předplatné neověřuje.</p>
+</div>
+<h3 id="aktivace-produktu-v-produkčním-prostředí">Aktivace produktu v produkčním prostředí</h3>
+<p>V produkčním prostředí je po instalaci nutné aktivovat produkt Analytics Suite:</p>
 <ol>
-<li>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Nastavení Analytics Suite</strong> a poté vyberte související odkaz.</li>
-<li>Na stránce <strong>Nastavení Analytics Suite</strong> aktivujte modul zaškrtnutím políčka <strong>Povoleno</strong>.
-<img src="media/analytics-suite-setup-bc.png" alt="Nastavení Analytics Suite"></li>
-<li>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Informace o společnosti</strong> a poté vyberte související odkaz.</li>
-<li>Na stránce <strong>Informace o společnosti</strong> a u dalších společností, které chcete analyzovat v Analytics Suite, aktivujte možnost <strong>Zahrnout do Analytics Suite</strong>.
-<img src="media/analytics-suite-company-information.png" alt="Povolení Analytics Suite"></li>
+<li><p>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Seznam předplatných ARICOMA</strong> a poté vyberte související odkaz.</p>
+</li>
+<li><p>Otevřete stránku <strong>Nákup produktu firmy ARICOMA</strong>.</p>
+</li>
+<li><p>Vyberte řádek s rozšířením <strong>Analytics Suite</strong> (doplněk <strong>Analytics Suite</strong>). Pole <strong>Rozšíření instalováno</strong> musí být zaškrtnuté.</p>
+</li>
+<li><p>Spusťte akci <strong>Koupit produkt</strong> a pokračujte podle průvodce.</p>
+<p><img src="media/analytics-suite-buy-product.png" alt="Nákup produktu Analytics Suite"></p>
+</li>
+</ol>
+<p>Stav předplatného ukazují pole <strong>Zakoupeno</strong> a <strong>Zkouška</strong>. Po dobu zkušebního období je zaškrtnuté pole <strong>Zkouška</strong>. Po dokončení nákupu je zaškrtnuté pole <strong>Zakoupeno</strong>. Podrobnosti o správě předplatného najdete v článku <a href="monetization.html">Monetizace</a>.</p>
+<h2 id="nastavení-analytics-suite-v-business-central">Nastavení Analytics Suite v Business Central</h2>
+<p>Nastavení modulu se provádí na těchto stránkách:</p>
+<table>
+<thead>
+<tr>
+<th>Stránka</th>
+<th>Pole</th>
+<th>Platnost</th>
+<th>Povinné</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nastavení Analytics Suite</strong></td>
+<td><strong>Povoleno</strong>, <strong>Datum uzávěrky historických dat</strong></td>
+<td>Společné pro všechny společnosti</td>
+<td>Ano</td>
+</tr>
+<tr>
+<td><strong>Informace o společnosti</strong></td>
+<td><strong>Zahrnout do Analytics Suite</strong></td>
+<td>Pro každou společnost zvlášť</td>
+<td>Ano</td>
+</tr>
+<tr>
+<td><strong>(Finanční výkaz) Definice řádků</strong></td>
+<td><strong>Zahrnout do Analytics Suite</strong></td>
+<td>Pro každou definici zvlášť</td>
+<td>Jen pro reporty finančních výkazů</td>
+</tr>
+</tbody>
+</table>
+<h3 id="aktivace-modulu">Aktivace modulu</h3>
+<ol>
+<li><p>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Nastavení Analytics Suite</strong> a poté vyberte související odkaz.</p>
+</li>
+<li><p>Na stránce <strong>Nastavení Analytics Suite</strong> na záložce <strong>Obecné</strong> vyplňte pole:</p>
+<table>
+<thead>
+<tr>
+<th>Pole</th>
+<th>Popis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Povoleno</strong></td>
+<td>Aktivuje funkce modulu Analytics Suite. Dokud není modul povolen, nelze v <strong>Informacích o společnosti</strong> zahrnout společnost do Analytics Suite a Power BI aplikace nenačte žádná data.</td>
+</tr>
+<tr>
+<td><strong>Datum uzávěrky historických dat</strong></td>
+<td>Volitelné. Věcné položky, položky zboží a položky ocenění zaúčtované do tohoto data (včetně) se exportují pouze v agregované podobě – seskupené po měsících a podle globálních dimenzí. Položky zaúčtované po tomto datu se exportují s plnými detaily. Pokud pole necháte prázdné, exportují se všechna data detailně. Pole slouží ke zmenšení objemu dat a zrychlení načítání u databází s dlouhou historií.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="media/analytics-suite-setup-bc.png" alt="Nastavení Analytics Suite"></p>
+</li>
+</ol>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Nastavení na stránce <strong>Nastavení Analytics Suite</strong> je společné pro všechny společnosti v prostředí – stačí ho provést jednou.</p>
+</div>
+<h3 id="zahrnutí-společností">Zahrnutí společností</h3>
+<ol>
+<li><p>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Informace o společnosti</strong> a poté vyberte související odkaz.</p>
+</li>
+<li><p>Na stránce <strong>Informace o společnosti</strong> ve skupině <strong>Aricoma Analytics Suite</strong> zaškrtněte pole <strong>Zahrnout do Analytics Suite</strong>.</p>
+</li>
+<li><p>Kroky 1–2 opakujte v každé další společnosti, kterou chcete v Analytics Suite analyzovat.</p>
+<p><img src="media/analytics-suite-company-information.png" alt="Povolení Analytics Suite"></p>
+</li>
 </ol>
 <div class="IMPORTANT">
 <h5>Important</h5>
-<p>S instalací modulu máte k dispozici následující Sady oprávnění:</p>
-<pre><code>|Název sady           |Popis                                    |
-|-                    |-                                        |
-| ANALYTICSSUITE_ACC  | Přístup k funkcionalitám modulu, nikoliv k datům |
-</code></pre>
+<p>Pole <strong>Zahrnout do Analytics Suite</strong> lze zaškrtnout až po povolení modulu. Jinak se zobrazí chyba <em>Tuto akci nelze spustit, pokud není povoleno rozšíření Aricoma Analytics Suite!</em></p>
 </div>
+<h3 id="zahrnutí-finančních-výkazů">Zahrnutí finančních výkazů</h3>
+<p>Do Analytics Suite se exportují pouze definice finančních výkazů, které jsou k tomu výslovně označeny.</p>
+<ol>
+<li><p>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Definice řádků</strong> a poté vyberte související odkaz.</p>
+</li>
+<li><p>Na stránce <strong>(Finanční výkaz) Definice řádků</strong> zaškrtněte u každé definice, kterou chcete v Power BI vyhodnocovat, pole <strong>Zahrnout do Analytics Suite</strong>.</p>
+</li>
+<li><p>Postup opakujte v každé společnosti zahrnuté do Analytics Suite.</p>
+<p><img src="media/analytics-suite-row-definitions.png" alt="Zahrnutí finančních výkazů do Analytics Suite"></p>
+</li>
+</ol>
+<h3 id="sady-oprávnění">Sady oprávnění</h3>
+<p>S instalací modulu je k dispozici následující sada oprávnění:</p>
+<table>
+<thead>
+<tr>
+<th>Název sady</th>
+<th>Popis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ANALYTICSSUITE_ACC</strong></td>
+<td>Přístup k funkcím modulu (stránka nastavení a API stránky Analytics Suite), nikoliv k datům. Uživatel nebo aplikace, pod kterou se Power BI připojuje, potřebuje navíc oprávnění ke čtení dat Business Central.</td>
+</tr>
+</tbody>
+</table>
 <h2 id="připojení-power-bi-aplikace-k-datům">Připojení Power BI aplikace k datům</h2>
 <p>Pro správné zobrazení reportů a dashboardů je nutné propojit Power BI aplikaci s vaším prostředím Business Central:</p>
 <ol>

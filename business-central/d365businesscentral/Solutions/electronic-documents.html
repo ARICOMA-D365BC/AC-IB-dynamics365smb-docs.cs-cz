@@ -70,7 +70,7 @@
 <h1 id="odesílání-elektronických-dokladů">Odesílání elektronických dokladů</h1>
 
 <blockquote>
-<p>Aktualizace 30.06.2025</p>
+<p>Aktualizace 27.10.2026</p>
 </blockquote>
 <p>Modul <strong>Odesílání elektronických dokladů</strong> slouží k automatizaci moderní bezpapírové výměny (nejen) daňových dokladů se zákazníkem či dodavatelem. Funkcionalita výrazně rozšiřuje možnosti, které Business Central poskytuje, hned v několika oblastech.</p>
 <p>V první řadě se jedná o vylepšenou uživatelskou přívětivost. Uživatel vždy ví, jakým způsobem a v jakém formátu bude doklad odeslán k partnerovi a následně také, kdy k tomu došlo. Může dokonce tyto parametry na konkrétní dokladech upravit dle aktuálních potřeb či jen provést dodatečné další odeslání.</p>
@@ -140,6 +140,18 @@
 <li>Na stránce Nákupní objednávka spusťte akci <em>Odeslat</em>.</li>
 <li>Ověřte, že se na navýší hodnota pole <em>Kolikrát odeslán el.doklad</em>.</li>
 </ol>
+<h3 id="odeslání-dokladu-ve-formátu-word">Odeslání dokladu ve formátu Word</h3>
+<p>Doklad, jehož sestava má nastavený layout typu Word, se standardně odešle jako PDF. Pokud partner potřebuje doklad v editovatelné podobě (DOCX), lze to zapnout pro konkrétní profil odesílání dokladů.</p>
+<ol>
+<li>Ověřte, že má zákazník (příp. dodavatel) na své kartě nastaven Profil odesílání dokladů, který má zapnuté pole <strong>Exportovat sestavy Word</strong> (viz <a href="electronic-documents-setup.html#export-sestav-ve-form%C3%A1tu-word">Export sestav ve formátu Word</a>).</li>
+<li>Ověřte, že sestava pro dané použití ve Výběru sestav používá layout typu Word.</li>
+<li>Odešlete doklad některým z postupů popsaných výše.</li>
+<li>Ověřte, že partnerovi přišel doklad ve formátu DOCX.</li>
+</ol>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Sestavy s layoutem Excel se odesílají jako soubor XLSX a ostatní sestavy jako PDF, bez ohledu na toto nastavení.</p>
+</div>
 <h3 id="změna-přednastaveného-odesílání-v-návazných-prodejních-dokladech">Změna přednastaveného odesílání v návazných prodejních dokladech</h3>
 <p>Následující scénář popisuje situaci, kdy se uživatel v průběhu obchodního případu rozhodne pro změnu v odesílání dokladů, které teprve budou vytvořeny. Předpokladem je existence nastavení odesílání dle typů dokladů (viz Profily odesílání dokladů dle typů dokladů), konkrétně pro zákazníka odesílání jak nabídky, tak objednávky a faktury (příp. i dodacího listu).</p>
 <ol>

@@ -70,7 +70,7 @@
 <h1 id="odesílání-elektronických-dokladů---nastavení">Odesílání elektronických dokladů - Nastavení</h1>
 
 <blockquote>
-<p>Aktualizace 20.06.2023</p>
+<p>Aktualizace 27.10.2026</p>
 </blockquote>
 <p>Než budete moci využívat rozšířených možností odesílání elektronických dokladů, musíte nakonfigurovat pravidla a hodnoty, které definují požadavky společnosti v této oblasti.</p>
 <h2 id="profily-odesílání-dokladů">Profily odesílání dokladů</h2>
@@ -84,6 +84,24 @@
 <div class="WARNING">
 <h5>Warning</h5>
 <p>Tento modul není uzpůsoben pro použití hodnoty „Elektronický doklad“ v poli E-mail příloha. Namísto toho je třeba použít hodnotu „Prostřednictvím služby výměny dokumentů“ v poli Elektronický doklad (viz také Nastavení formátu ISDOC a XML).</p>
+</div>
+<h3 id="export-sestav-ve-formátu-word">Export sestav ve formátu Word</h3>
+<p>Na kartě Profil odesílání dokladů je v sekci Možnosti odesílání k dispozici pole <strong>Exportovat sestavy Word</strong>. Pole určuje, v jakém formátu se vytvoří soubor ze sestavy, která má nastavený layout typu Word. Týká se to exportu dokladů pomocí formátu elektronického dokladu, který používá codeunit 52067927 <em>ExportElDocReports_ach</em>.</p>
+<ul>
+<li><strong>Pole je zapnuté:</strong> sestava s layoutem Word se uloží jako dokument Word (DOCX).</li>
+<li><strong>Pole je vypnuté (výchozí stav):</strong> sestava s layoutem Word se uloží jako PDF.</li>
+</ul>
+<p>Sestavy s layoutem Excel se ukládají jako soubor Excel (XLSX) bez ohledu na toto pole. Ostatní sestavy se ukládají jako PDF.</p>
+<ol>
+<li>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Profily odesílání dokladů</strong> a poté vyberte související odkaz.</li>
+<li>Otevřete požadovaný profil odesílání dokladů.</li>
+<li>V sekci Možnosti odesílání zapněte pole <strong>Exportovat sestavy Word</strong>.</li>
+<li>Zavřete stránku.</li>
+</ol>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Rozhoduje profil odesílání dokladů nastavený na kartě zákazníka (u nákupních dokladů na kartě dodavatele). Pokud je ve Výběru sestav pro dané použití označeno více sestav jako příloha e-mailu, všechny vytvořené soubory se zabalí do jednoho souboru ZIP.</p>
+<p>Pokud je ve Výběru sestav zadán vlastní layout sestavy typu Word, vytvoří se dokument Word vždy, bez ohledu na pole <strong>Exportovat sestavy Word</strong>.</p>
 </div>
 <h2 id="profily-odesílání-dokladů-dle-typů-dokladů">Profily odesílání dokladů dle typů dokladů</h2>
 <h3 id="výchozí-nastavení">Výchozí nastavení</h3>
