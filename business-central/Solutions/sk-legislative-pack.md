@@ -32,6 +32,7 @@ ms.search.keywords: Slovak, localization, SK Fiscal Printers Integration
 |Odsouhlasení salda zákazníka a dodavatele.|[Odsouhlasení salda](sk-balance-reconciliation.md)|
 |Uplatnění daňových odpisů dle počtu kalendárných měsíců dle Zákona o dani z příjmů.|[Daňové odpisy](sk-tax-depreciation.md)|
 |Integrace s SK fiskálními tiskárnami poskytuje přímé propojení s fiskálními tiskárnami od firmy VAROS.|[Integrace s SK fiskálními tiskárnami](SK-FiscalPrinters-Integration.md)|
+|Odesílání a příjem elektronických faktur (SK eFaktura) přes síť Peppol a e-poštára Flowis.|[SK eFaktura](sk-efaktura.md)|
 
 > [!IMPORTANT] 
 > Aby se uživatelé nedostali do problémů s používáním Business Central, jakmile aktivujete funkcionalitu modulu, nejprve nastavte oprávnění k funkcionalitě.
