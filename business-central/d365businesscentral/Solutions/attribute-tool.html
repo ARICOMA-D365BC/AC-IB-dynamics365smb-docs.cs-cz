@@ -67,44 +67,154 @@
         <div class="article row grid-right">
           <div class="col-md-10">
             <article class="content wrap" id="_content" data-uid="">
-<h1 id="správa-atributů">Správa atributů</h1>
 
-<p>Modul <strong>Správa atributů</strong> je rozšíření pro hromadnou práci s atributy zboží tak, aby uživatel nemusel zadávat atributy zboží u jednotlivých produktů, ale aby je mohl přidat, upravit či smazat pro všechny produkty na jedné stránce. Součástí nástroje je i export a import atributů do souboru excel</p>
-<p>Funkcionalita je dostupná na stránce <strong>Správa atributů</strong>, odkud se spouští jednotlivé funkce pro práci s atributy.</p>
+
+<blockquote>
+<p>Aktualizace: 22.12.2026</p>
+</blockquote>
+<h1 id="správa-atributů">Správa atributů</h1>
+<p>Modul <strong>Správa atributů</strong> je rozšíření pro hromadnou práci s atributy zboží tak, aby uživatel nemusel zadávat atributy zboží u jednotlivých produktů, ale aby je mohl přidat, upravit či smazat pro všechny produkty na jedné stránce. Součástí nástroje je i export a import atributů do souboru excel. Nástroj umožňuje pracovat nejen s atributy zboží, ale také s atributy <strong>kategorií zboží</strong>, a hodnoty atributů lze automaticky <strong>synchronizovat s poli na kartě zboží</strong>.</p>
+<p>Funkcionalita je dostupná na stránce <strong>Správa atributů</strong>, odkud se spouští jednotlivé funkce pro práci s atributy. Na stránce jsou k dispozici také informační panely <strong>Detail zboží</strong>, <strong>Obrázek</strong> a <strong>Atributy zboží</strong> pro aktuálně vybraný řádek.</p>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Na stránce <strong>Správa atributů</strong> se pracuje s daty načtenými do dočasné tabulky. Změny se do atributů zapíší až po výběru ikony <strong>Zápis dat</strong>.</p>
+</div>
+<p>Správa atributů je dostupná také v navigační nabídce modulů ARICOMA, kde je v sekci <strong>Attribute Tool</strong> odkaz na stránku <strong>Správa atributů</strong> a podsekce <strong>Reporty</strong> s reportem <strong>Export atributů</strong>.</p>
 <h2 id="vytváření-nových-atributů">Vytváření nových atributů</h2>
 <ol>
 <li>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Správa atributů</strong> a poté vyberte související odkaz.</li>
 <li>Na stránce <strong>Správa atributů</strong> vyberte ikonu <strong>Nový</strong>.</li>
-<li>Zadejte <strong>Číslo zboží</strong>, <strong>Název atributu</strong> a <strong>Hodnotu atributu</strong>.</li>
+<li>V poli <strong>Typ cíle pro nové řádky</strong> vyberte, zda nové řádky patří ke <strong>Zboží</strong>, nebo ke <strong>Kategorii zboží</strong>.</li>
+<li>Zadejte <strong>Číslo zboží</strong> (u kategorie zboží kód kategorie), <strong>Název atributu</strong> a <strong>Hodnotu atributu</strong>. Měrná jednotka se doplní z definice atributu.</li>
 <li>Do pole <strong>Akce</strong> se automaticky přidá hodnota <strong>Vytvořit</strong>.</li>
 <li>Nyní vyberte ikonu <strong>Zápis dat</strong>.</li>
 </ol>
 <p><img src="media/createnew.png" alt="Create New"></p>
-<p>Pro kontrolu si můžete zobrazit stránku <strong>Zboží</strong> a pro dané zboží ověřit atributy, které jste zadali.</p>
+<p>Pro kontrolu si můžete zobrazit stránku <strong>Zboží</strong> (případně <strong>Kategorie zboží</strong>) a ověřit atributy, které jste zadali.</p>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Pokud typ cíle nevyberete, systém nový řádek nepřidá a zobrazí chybu. Po načtení dat se typ cíle nastaví automaticky podle načtených záznamů.</p>
+</div>
 <h2 id="úprava-existujících-atributů">Úprava existujících atributů</h2>
 <p>Po vytvoření atributů je možné atributy upravovat nebo je smazat.
-Nejprve je ale potřeba existující atributy zobrazit následovně:</p>
+Nejprve je ale potřeba existující atributy zobrazit následovně (atributy zboží a atributy kategorií zboží se načítají samostatně):</p>
 <ol>
 <li>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Správa atributů</strong> a poté vyberte související odkaz.</li>
-<li>Na stránce <strong>Správa atributů</strong> vyberte ikonu <strong>Načtení dat</strong> a nyní si můžete zafiltrovat, které atributy zboží chcete načíst podle zboží či názvu atributu.</li>
+<li>Na stránce <strong>Správa atributů</strong> vyberte ikonu <strong>Načtení dat zboží</strong> a nyní si můžete zafiltrovat, které atributy zboží chcete načíst podle zboží či názvu atributu.</li>
 <li>Po vyfiltrování klikněte na tlačítko <strong>OK</strong>.</li>
 </ol>
 <p><img src="media/filterattributes.png" alt="Filter Attributes"></p>
-<p>Zobrazená data můžete libovolně upravovat. Pokud si přejete u daného atributu zboží změnit hodnotu, změníte hodnotu v poli <strong>Hodnota atributu</strong> a systém automaticky změní hodnotu pole akce na <strong>Upravit</strong>. Pokud si přejete daný atribut smazat, změníte hodnotu pole akce na <strong>Smazat</strong>. Jakmile máte všechny úpravy provedené, vyberete ikonu <strong>Zápis dat</strong> čímž změny aplikujete na data u zboží.</p>
+<p>Zobrazená data můžete libovolně upravovat. Pokud si přejete u daného atributu zboží změnit hodnotu, změníte hodnotu v poli <strong>Hodnota atributu</strong> a systém automaticky změní hodnotu pole akce na <strong>Upravit</strong>. Pokud si přejete daný atribut smazat, změníte hodnotu pole akce na <strong>Smazat</strong>. Akci lze u vybraných řádků nastavit hromadně ikonami <strong>Nastavit na upravit</strong> a <strong>Nastavit na smazat</strong>. Jakmile máte všechny úpravy provedené, vyberete ikonu <strong>Zápis dat</strong> čímž změny aplikujete na data u zboží.</p>
 <div class="NOTE">
 <h5>Note</h5>
-<p>Pokud nevyberete ikonu <strong>Zápis dat</strong>, data zůstanou nezměněna. Načtením dat přes ikonu <strong>Načtení dat</strong> se automaticky přepíšou data již zapsané na stránce a neaplikují se na atributy zboží.</p>
+<p>Pokud nevyberete ikonu <strong>Zápis dat</strong>, data zůstanou nezměněna. Načtením dat přes ikonu <strong>Načtení dat zboží</strong> nebo <strong>Načtení dat kategorií zboží</strong> se automaticky přepíšou data již zapsané na stránce a neaplikují se na atributy zboží.</p>
 </div>
 <p><img src="media/changes.png" alt="Changes"></p>
 <p>Pokud si přejete hromadně smazat několik atributů zboží, klikněte u jednoho ze záznamů na <strong>Tři tečky</strong> a klikněte na tlačítko <strong>Vybrat více</strong>. To Vám umožní vybrat více záznamů kliknutím na <strong>Kroužek</strong> před požadovaným záznamem. Jakmile máte vybrané všechny požadované záznamy, vyberte ikonku <strong>Nastavit na smazat</strong>, čímž se u vybraných záznamů nastaví hodnota pole akce na <strong>Smazat</strong>. Pro aplikování změn opět vyberete ikonku <strong>Zápis dat</strong>.</p>
 <p><img src="media/settodelete.png" alt="Set To Delete"></p>
+<h2 id="atributy-kategorií-zboží">Atributy kategorií zboží</h2>
+<p>Kromě atributů zboží lze stejným způsobem spravovat také atributy <strong>kategorií zboží</strong>.</p>
+<ol>
+<li>Na stránce <strong>Správa atributů</strong> vyberte ikonu <strong>Načtení dat kategorií zboží</strong>.</li>
+<li>Zadejte filtry podle <strong>Kódu</strong>, <strong>Popisu</strong> nebo <strong>Nadřazené kategorie</strong> a případně podle <strong>Názvu atributu</strong> a <strong>Hodnoty atributu</strong>.</li>
+<li>Klikněte na tlačítko <strong>OK</strong>.</li>
+</ol>
+<p>Na stránce se zobrazí atributy zadané u vybraných kategorií zboží. V poli <strong>Číslo zboží</strong> je v tomto případě uveden kód kategorie zboží. Zobrazená data upravujete stejně jako u zboží: změnou hodnoty se akce nastaví na <strong>Upravit</strong>, akcí <strong>Smazat</strong> nebo ikonou <strong>Nastavit na smazat</strong> atribut odstraníte a nové atributy přidáte ikonou <strong>Nový</strong> s typem cíle <strong>Kategorie zboží</strong>. Změny se opět potvrdí ikonou <strong>Zápis dat</strong>.</p>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Na jedné stránce <strong>Správa atributů</strong> lze pracovat buď se zbožím, nebo s kategoriemi zboží. Typ cíle se po načtení dat nastaví automaticky a nelze jej změnit, dokud jsou na stránce načtená data.</p>
+</div>
 <h2 id="úprava-atributů-v-excelu">Úprava atributů v Excelu</h2>
 <p>Další možností úpravy atributů je pomocí aplikace Excel.</p>
 <p>Podle předchozí části si opět můžete vyfiltrovat a načíst data v Business Central. Tyto data si pomocí ikony <strong>Export dat</strong> můžete vyexportovat do excelového souboru. Popřípadě můžete dát <strong>Export dat</strong> bez předešlého filtrování a načtení dat, čímž získáte excel soubor s rozložením pro správu atributů.</p>
 <p><img src="media/excelattributes.png" alt="Excel Attributes"></p>
-<p>V Excel souboru si můžete upravit hodnoty podle potřeby a poté kliknout na ikonu <strong>Import dat</strong> v Business Central a vložit zde excelový soubor. Po vložení se zobrazí data v Business Central. Hodnota pole <strong>Akce</strong> bude určena podle hodnoty, kterou jste zadali v Excelu. Pokud jste žádnou nezadali, tak se upraví podle změn provedených s daným atributem. Například pokud zadáte číslo zboží a název atributu existujícího atributu zboží, ale zadáte jinou hodnotu atributu než tu, která u něj teď je, hodnota pole bude automaticky změněna na hodnotu <strong>Upravit</strong>.</p>
-<p>Takto naimportovaná data můžete zkontrolovat a upravit. Po kontrole vyberte ikonu <strong>Zápis dat</strong> a data se propíší ke  zboží.</p>
+<p>V Excel souboru si můžete upravit hodnoty podle potřeby a poté kliknout na ikonu <strong>Import dat atributů zboží</strong> (pro kategorie zboží na ikonu <strong>Import dat atributů kategorií zboží</strong>) v Business Central a vložit zde excelový soubor. Po vložení se zobrazí data v Business Central. Hodnota pole <strong>Akce</strong> bude určena podle hodnoty, kterou jste zadali v Excelu. Pokud jste žádnou nezadali, tak se upraví podle změn provedených s daným atributem. Například pokud zadáte číslo zboží a název atributu existujícího atributu zboží, ale zadáte jinou hodnotu atributu než tu, která u něj teď je, hodnota pole bude automaticky změněna na hodnotu <strong>Upravit</strong>.</p>
+<p>Při importu systém řádky zkontroluje. Pokud číslo zboží, kategorie zboží nebo atribut v Business Central neexistuje, nastaví se v poli <strong>Akce</strong> hodnota <strong>Číslo zboží neexistuje</strong>, <strong>Kategorie zboží neexistuje</strong> nebo <strong>Atribut neexistuje</strong>. Takové řádky je potřeba před zápisem opravit nebo odstranit.</p>
+<p>Takto naimportovaná data můžete zkontrolovat a upravit. Po kontrole vyberte ikonu <strong>Zápis dat</strong> a data se propíší ke zboží (nebo kategorii zboží).</p>
+<p>Export atributů do Excelu je dostupný také jako report <strong>Export atributů</strong> v navigační nabídce modulů ARICOMA.</p>
 <p><img src="media/importedattributes.png" alt="Imported Attributes"></p>
+<h2 id="překlad-hodnot-atributů">Překlad hodnot atributů</h2>
+<p>Na stránce <strong>Hodnoty atributů zboží</strong> je k dispozici akce <strong>Překlad hodnoty</strong>, která zobrazí textové hodnoty vybraného atributu na stránce <strong>Hodnoty atributu zboží</strong>, kde je možné doplnit jejich překlady. Zobrazují se pouze hodnoty typu text a výběr, číselné hodnoty a data se nezobrazují.</p>
+<h2 id="synchronizace-atributů-a-polí-na-kartě-zboží">Synchronizace atributů a polí na kartě zboží</h2>
+<p>Hodnoty vybraných atributů lze přenášet do konkrétních polí na kartě zboží (například do pole přidaného rozšířením) a naopak. Změna se tak zadává jen na jednom místě. Synchronizace funguje <strong>jednosměrně v obou směrech</strong> i <strong>obousměrně</strong>.</p>
+<h3 id="nastavení-synchronizace">Nastavení synchronizace</h3>
+<ol>
+<li>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Nastavení synchronizace atributů zboží</strong> a poté vyberte související odkaz.</li>
+<li>Pro každý atribut, který chcete synchronizovat, přidejte řádek.</li>
+<li>V poli <strong>ID atributu položky</strong> vyberte atribut zboží. <strong>Název atributu položky</strong> se doplní automaticky.</li>
+<li>V poli <strong>Číslo pole</strong> vyberte pole na kartě zboží (tabulka Zboží). <strong>Název pole</strong> se doplní automaticky. Pole <strong>Číslo tabulky</strong> se nastaví samo, synchronizace pracuje pouze s tabulkou Zboží.</li>
+<li>V poli <strong>Směr synchronizace</strong> vyberte, kam se hodnota přenáší:
+<ul>
+<li><strong>Atribut do pole</strong> – hodnota atributu se zapíše do pole na kartě zboží.</li>
+<li><strong>Pole do atributu</strong> – hodnota pole na kartě zboží se zapíše do atributu zboží.</li>
+<li><strong>Obousměrně</strong> – přenáší se oběma směry.</li>
+</ul>
+</li>
+<li>Podle směru případně upravte další pole řádku:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Pole</th>
+<th>Platí pro</th>
+<th>Význam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Chybějící hodnota možnosti</strong></td>
+<td>Pole do atributu, atribut typu Možnost</td>
+<td>Určuje, co se stane, když hodnota pole mezi hodnotami atributu neexistuje: <strong>Chyba</strong> (zobrazí se chyba), <strong>Přeskočit</strong> (zboží se nezmění), <strong>Vytvořit</strong> (hodnota se u atributu vytvoří). U atributů jiného typu se chybějící hodnota vždy vytvoří.</td>
+</tr>
+<tr>
+<td><strong>Zdroj při dávce</strong></td>
+<td>Obousměrně</td>
+<td>Určuje, která strana je při hromadné synchronizaci správná: <strong>Atribut</strong> (přepíše se pole), nebo <strong>Pole</strong> (přepíše se atribut).</td>
+</tr>
+<tr>
+<td><strong>Při odebrání atributu</strong></td>
+<td>Atribut do pole, obousměrně</td>
+<td>Prázdná hodnota pole při odebrání atributu od zboží vyprázdní. Hodnota <strong>Ponechat hodnotu</strong> pole nechá beze změny.</td>
+</tr>
+<tr>
+<td><strong>Vypnout okamžitou synchronizaci</strong></td>
+<td>Pole do atributu, obousměrně</td>
+<td>Změna pole na kartě zboží se do atributu nepřenese hned, ale až při hromadné synchronizaci.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="media/attribut-tool-synchro.png" alt="Nastavení synchronizace atributů zboží"></p>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Jedno pole lze plnit z jednoho atributu a jeden atribut lze plnit z jednoho pole. Systém také zkontroluje, že typ atributu odpovídá typu pole. Například desetinné číslo nelze zapsat do pole typu celé číslo. Při nesplnění se zobrazí chyba už při zadání řádku.</p>
+</div>
+<p>Jako pole lze vybrat pole typu text, kód, ano/ne, výběr (včetně výčtových typů), celé číslo, desetinné číslo a datum. Pole typu FlowField, FlowFilter, binární pole a pole označená jako odstraněná vybrat nelze. Hodnoty výběru se přiřazují podle názvu nebo popisku hodnoty.</p>
+<h3 id="z-atributu-do-pole">Z atributu do pole</h3>
+<p>Při přidání nebo změně hodnoty atributu na zboží se hodnota ihned zapíše do nastaveného pole na kartě zboží. Čísla a data se přebírají z číselné hodnoty a hodnoty typu datum, takže nezáleží na regionálním nastavení uživatele. Hodnota se do pole zapíše jen tehdy, když se liší od stávající. Odebrání atributu pole vyprázdní (číselná pole se nastaví na nulu), pokud není na řádku nastaveno <strong>Ponechat hodnotu</strong>.</p>
+<h3 id="z-pole-do-atributu">Z pole do atributu</h3>
+<p>Při změně pole na kartě zboží se hodnota ihned zapíše do atributu zboží. Při založení nového zboží se přenesou všechna nastavená pole, při úpravě pouze pole, která se změnila.</p>
+<ul>
+<li>Pokud je pole prázdné, atribut se od zboží odebere. Za prázdné se považuje prázdný text, nula, prázdné datum a první hodnota výběru.</li>
+<li>Pokud pole obsahuje hodnotu, zboží dostane odpovídající hodnotu atributu. Když taková hodnota neexistuje, vytvoří se (u atributu typu Možnost podle nastavení <strong>Chybějící hodnota možnosti</strong>).</li>
+<li>Stávající hodnoty atributů se nepřejmenovávají, protože je mohou používat i jiné položky. Pokud se hodnota u zboží změní, přiřadí se jiná hodnota.</li>
+<li>Zablokované atributy se přeskakují.</li>
+</ul>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Okamžitá synchronizace z pole do atributu se spouští při každé změně zboží, ale pro uživatele bez oprávnění sady oprávnění Attribute Tool se přeskočí. Dochází k ní i při zápisu z kódu a z importu. Zápis synchronizace sám další synchronizaci nespouští, takže u obousměrných řádků nevzniká smyčka.</p>
+</div>
+<h3 id="hromadná-a-ruční-synchronizace">Hromadná a ruční synchronizace</h3>
+<ul>
+<li><strong>Na kartě zboží</strong> – akce <strong>Synchronizovat atributy položek</strong> provede synchronizaci jednoho zboží podle nastavení každého řádku. Akce <strong>Naplnit atributy z polí</strong> zapíše hodnoty polí do atributů. Zobrazuje se jen tehdy, pokud existuje alespoň jeden řádek se směrem <strong>Pole do atributu</strong> nebo <strong>Obousměrně</strong>.</li>
+<li><strong>Hromadně</strong> – akce <strong>Hromadná synchronizace všech položek</strong> na stránce <strong>Nastavení synchronizace atributů zboží</strong> projde všechno zboží podle nastavení řádků. U obousměrných řádků rozhoduje <strong>Zdroj při dávce</strong>.</li>
+<li><strong>Pomocí reportu</strong> – report <strong>Synchronizovat atributy položek</strong> umožňuje omezit zboží filtry podle čísla zboží, kategorie zboží, typu, čísla dodavatele nebo kódu výrobce. V poli <strong>Směr</strong> zvolte <strong>Podle nastavení</strong>, nebo jen jeden směr (atribut do pole, pole do atributu). Při volbě konkrétního směru se zpracují všechny řádky, které v tomto směru zapisují, včetně obousměrných. Report vyžaduje alespoň jeden řádek nastavení.</li>
+<li><strong>Pravidelně</strong> – akce <strong>Naplánovat periodickou synchronizaci</strong> vytvoří záznam fronty úloh, který každý den v noci (mezi 3:00 a 4:59) provede synchronizaci všeho zboží podle nastavení. Po vytvoření lze záznam fronty úloh rovnou zobrazit. V poli <strong>Parametr</strong> záznamu lze směr omezit hodnotou <code>ATTR2FIELD</code> (atribut do pole) nebo <code>FIELD2ATTR</code> (pole do atributu). Prázdný parametr znamená směr podle nastavení řádků a jiná hodnota způsobí chybu.</li>
+</ul>
+<p>Chyba u jednoho zboží hromadnou synchronizaci nezastaví. Zboží se zpracuje samostatně a chyba se zaznamená. Po dokončení se zobrazí počet zpracovaného zboží a při chybách lze zobrazit jejich seznam s číslem zboží, atributem, polem a hodnotou, kterou nešlo zapsat.</p>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Synchronizace se týká pouze atributů zboží. Atributy kategorií zboží se s poli nesynchronizují.</p>
+</div>
 <p><strong>Viz také</strong></p>
 <p><a href="https://learn.microsoft.com/cs-cz/dynamics365/business-central/inventory-how-work-item-attributes">Práce s atributy zboží</a></p>
 </article>

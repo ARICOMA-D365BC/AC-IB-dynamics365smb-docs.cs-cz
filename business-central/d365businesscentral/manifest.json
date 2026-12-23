@@ -5874,10 +5874,10 @@
       "output": {
         ".html": {
           "relative_path": "Solutions/_template.html",
-          "hash": "j/N7IkkedrauGJS1PQYfNkFGawz0D+0bVIuifMhtXVs="
+          "hash": "Ikp7KFi+89zpsbMI5DUPzVc+CCIuDFjAvP8Xo6e8qyo="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -5889,7 +5889,7 @@
           "hash": "1KOnaGXSS4Rs6fOuAW5+yx+mFMaq7R/7W2BmBYKP4d4="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -5901,7 +5901,7 @@
           "hash": "4DHTqwMjjqtj72SoC3rPorrz91JkteflBe4NYSxs2G0="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -5933,14 +5933,26 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "Solutions/attribute-tool-old.md",
+      "output": {
+        ".html": {
+          "relative_path": "Solutions/attribute-tool-old.html",
+          "hash": "3bedE3A4yYmzQ0S7xnLUO8JIdBjjYiInDbtJpVSScE8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "Solutions/attribute-tool.md",
       "output": {
         ".html": {
           "relative_path": "Solutions/attribute-tool.html",
-          "hash": "llOrSgsdCxoJP0DGIM/2o4yGJqlRI93wDR+rRNQXB00="
+          "hash": "eE6XSM+IcqRFhYHpUAkEWh22OkPMaZ6N0D3CiHnmGp0="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -6132,7 +6144,7 @@
           "hash": "xAPUhLxrv/yh9reyz1w/yxyVfEqqbBOa9lZ0uyHO8oI="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -6168,7 +6180,7 @@
           "hash": "GvUoSkYzm58v0/bo7qkoj3eTnaJP2zwN0TXg3cGxAQg="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -6180,7 +6192,7 @@
           "hash": "2U/AZ7AFxppng17XRo+9ZMA4Y5cphhmtTRKrnuGmHHE="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -6264,7 +6276,7 @@
           "hash": "xOKky+bf6IOnr0+eWZHoa6EcqIuO8TdsamdD0YVLFnc="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -6849,6 +6861,17 @@
       "output": {
         "resource": {
           "relative_path": "Solutions/media/aricomad365bc_saas_1280x720.png"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "Solutions/media/attribut-tool-synchro.png",
+      "output": {
+        "resource": {
+          "relative_path": "Solutions/media/attribut-tool-synchro.png"
         }
       },
       "is_incremental": false,
@@ -9078,6 +9101,50 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "Solutions/media/sk-efaktura-edocument.png",
+      "output": {
+        "resource": {
+          "relative_path": "Solutions/media/sk-efaktura-edocument.png"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "Solutions/media/sk-efaktura-flowis-setup.png",
+      "output": {
+        "resource": {
+          "relative_path": "Solutions/media/sk-efaktura-flowis-setup.png"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "Solutions/media/sk-efaktura-sales-invoice.png",
+      "output": {
+        "resource": {
+          "relative_path": "Solutions/media/sk-efaktura-sales-invoice.png"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "Solutions/media/sk-efaktura-service.png",
+      "output": {
+        "resource": {
+          "relative_path": "Solutions/media/sk-efaktura-service.png"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "Solutions/media/sk-intrastat.png",
       "output": {
         "resource": {
@@ -9963,7 +10030,7 @@
           "hash": "E667uy8CuR5Jm1EQsPnQiIP2cBkMJQ56vEvQ+h/zLhc="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -9975,7 +10042,7 @@
           "hash": "iaAwvJIiu96i1XiNAQsDuCT2wCz7N7/Z89YZvGF8UFQ="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -9987,7 +10054,7 @@
           "hash": "+XflGCICpVy02qOfW+/ZExxQyoGXxIc9X169r+9XP6k="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -9999,7 +10066,7 @@
           "hash": "smsXLpk3VOUGwYpG1zxyQkixV2gKgongiTFK4JApTIE="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10011,7 +10078,31 @@
           "hash": "xzDACynyfugizw1uL9MrGucg1LHqOW8P/Aem/f9KZes="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "Solutions/sk-efaktura-setup.md",
+      "output": {
+        ".html": {
+          "relative_path": "Solutions/sk-efaktura-setup.html",
+          "hash": "LBSZraa/0gXnJvUQYUP+NoalPwQTNMNI5XQK7oHdtao="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "Solutions/sk-efaktura.md",
+      "output": {
+        ".html": {
+          "relative_path": "Solutions/sk-efaktura.html",
+          "hash": "4mw1mexl3UgrfAJx5j1zsfZHTX0lWZQVw4Woq7nfulY="
+        }
+      },
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10047,7 +10138,7 @@
           "hash": "PjXcRbZ9XVxL7Pwq1SBZuqL7GRTo8qbIBIV/VRm+j44="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10059,7 +10150,7 @@
           "hash": "gshckkvDKvUjibLw4FTYouG9AgE6PNDiZZf3p9Y9k54="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10068,10 +10159,10 @@
       "output": {
         ".html": {
           "relative_path": "Solutions/sk-legislative-pack.html",
-          "hash": "oNrdtdtSL4PTlTLyQ4W9SzCiAXJnJvq9acKtbu4RMI8="
+          "hash": "5uZENph5gJWN8bB+Yxz24TRDvTPwfNBuMQeQLBBYEzU="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10083,7 +10174,7 @@
           "hash": "d+1Aj5/I4+B+a7f88EAJgjLUw2ZoPJ30G5Zc8ZurZ3s="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10098,7 +10189,7 @@
           "hash": "Eg9PIauaezwR1DiXc5o7glRQ9PfCJLtbuQ9/EQx6fC4="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10110,7 +10201,7 @@
           "hash": "g8PI+6VrdPeYq9yUHJwxIVwI1MgeY88ML+89zR72R4A="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10122,7 +10213,7 @@
           "hash": "+4OwLOzJzGqk5rUinLBY1gsNcmmuRkLYXTHD9RIReUU="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10134,7 +10225,7 @@
           "hash": "f2CSw+vtjxLthELKciKlWeTO1WqRV6FELykFYuC8pwA="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10146,7 +10237,7 @@
           "hash": "bIPcN1LhGEo9gLguzX8HkwfAe4wSrw8rbsRQrDr8fdY="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10158,7 +10249,7 @@
           "hash": "aSkdqvAkNJ4UYO2IDXEYB+PAygW8zeyNf+SMs1aOyDI="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10170,7 +10261,7 @@
           "hash": "Nq1xhVs9iz+jj2qoGsYVlBVH3VObgBMtx//N56c0nag="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10182,7 +10273,7 @@
           "hash": "lSHjbNOu72DxZJDx3Qx1V9NRJwhOGnNuotpgDUtFi7Q="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10194,7 +10285,7 @@
           "hash": "4aLYT3KqYsfBqQB7tDRku0RIkyoWDkwb8sYVPEJgKKE="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10206,7 +10297,7 @@
           "hash": "/fOIm8JfajnC4KeRPIP4MoBQYnNdeljTRcQB24CBAww="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -14530,6 +14621,17 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "d365businesscentral/Solutions/media/analytics-suite-buy-product.png",
+      "output": {
+        "resource": {
+          "relative_path": "d365businesscentral/Solutions/media/analytics-suite-buy-product.png"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "d365businesscentral/Solutions/media/analytics-suite-chart-of-acc.png",
       "output": {
         "resource": {
@@ -14699,6 +14801,17 @@
       "output": {
         "resource": {
           "relative_path": "d365businesscentral/Solutions/media/analytics-suite-receivables-bal.png"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "d365businesscentral/Solutions/media/analytics-suite-row-definitions.png",
+      "output": {
+        "resource": {
+          "relative_path": "d365businesscentral/Solutions/media/analytics-suite-row-definitions.png"
         }
       },
       "is_incremental": false,
@@ -17386,7 +17499,7 @@
           "hash": "mN8x4j2Ih6dlGRi2DeS1h7fEDr5kodWsbwGLahwG59w="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -17483,8 +17596,8 @@
         "ConceptualDocumentProcessor": {
           "can_incremental": true,
           "incrementalPhase": "build",
-          "total_file_count": 415,
-          "skipped_file_count": 411
+          "total_file_count": 418,
+          "skipped_file_count": 412
         },
         "ResourceDocumentProcessor": {
           "can_incremental": false,

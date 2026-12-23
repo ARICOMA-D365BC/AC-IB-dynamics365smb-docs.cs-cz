@@ -1,0 +1,269 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>ARICOMA SOLUTIONS - SK eFaktura </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="ARICOMA SOLUTIONS - SK eFaktura ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../TOC.html">
+    <meta property="docfx:tocrel" content="TOC.html">
+    
+    
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html">
+                <img id="logo" class="png" src="../logo.png" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="">
+<h1 id="sk-efaktura">SK eFaktura</h1>
+
+<blockquote>
+<p>Aktualizace 23.12.2026</p>
+</blockquote>
+<p>Od 1. 1. 2027 musí subjekty na Slovensku povinně vystavovat a přijímat elektronické faktury. SK Legislative Pack rozšiřuje modul <strong>E-Documents</strong> v Business Central o slovenské náležitosti e-faktury ve formátu <strong>Peppol BIS Billing 3.0</strong> a o integraci s e-poštárem <strong>Flowis</strong>, který doklady doručuje a přijímá prostřednictvím sítě <strong>Peppol</strong>.</p>
+<h2 id="přínosy">Přínosy</h2>
+<ul>
+<li>Automatické odeslání e-faktury hned po zaúčtování dokladu.</li>
+<li>Slovenské náležitosti e-faktury včetně zálohových daňových dokladů a DPH v cizí měně.</li>
+<li>Přehled o stavu doručení přímo v Business Central.</li>
+<li>Příjem dodavatelských e-faktur a vytvoření nákupních dokladů.</li>
+</ul>
+<h2 id="podporované-doklady">Podporované doklady</h2>
+<table>
+<thead>
+<tr>
+<th>Směr</th>
+<th>Doklady</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Odesílání</td>
+<td>Prodejní faktura, prodejní dobropis, servisní faktura, prodejní zálohový daňový doklad, prodejní zálohový dobropis, samofakturační nákupní faktura a dobropis (BC 29)</td>
+</tr>
+<tr>
+<td>Příjem</td>
+<td>Nákupní faktura, nákupní dobropis</td>
+</tr>
+</tbody>
+</table>
+<p>Před prvním použitím je nutné provést nastavení podle stránky <a href="sk-efaktura-setup.html">SK eFaktura - nastavení</a>.</p>
+<h2 id="odeslání-dokladu">Odeslání dokladu</h2>
+<p>Prodejní doklady vytvářejte a účtujte obvyklým způsobem. Po zaúčtování (akcí <strong>Účtovat</strong> i <strong>Účtovat a odeslat</strong>) se automaticky vytvoří elektronický dokument, vygeneruje se XML a odešle se do služby Flowis.</p>
+<p>Na fakturách a dobropisech jsou k dispozici tato pole:</p>
+<table>
+<thead>
+<tr>
+<th>Pole</th>
+<th>Popis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Typ dokladu Peppol</strong></td>
+<td>Typ dokladu podle číselníku <a href="https://docs.peppol.eu/poacc/billing/3.0/codelist/UNCL1001-inv/">UNCL1001</a>. Předvyplní se výchozí hodnotou (např. 380 pro fakturu). Změňte jej jen u specifických dokladů.</td>
+</tr>
+<tr>
+<td><strong>Neodesílat SK eFakturu</strong></td>
+<td>Vyřadí doklad z elektronické fakturace (například interní opravy).</td>
+</tr>
+</tbody>
+</table>
+<p><img src="media/sk-efaktura-sales-invoice.png" alt="Prodejní faktura s poli SK eFaktury" title="Prodejní faktura - Typ dokladu Peppol a Neodesílat SK eFakturu"></p>
+<div class="WARNING">
+<h5>Warning</h5>
+<p>Přepínač <strong>Neodesílat SK eFakturu</strong> nepoužívejte u dokladů s DPH, které podléhají povinné e-fakturaci. Doklad by nebyl odeslán, což je v rozporu se slovenskou legislativou.</p>
+</div>
+<p>Opravu zaúčtované faktury proveďte standardními akcemi <strong>Opravit</strong>, <strong>Storno</strong> nebo <strong>Vytvořit opravný dobropis</strong>. Vzniklý dobropis se odešle stejně jako faktura.</p>
+<h3 id="stav-elektronického-dokumentu">Stav elektronického dokumentu</h3>
+<p>Elektronický dokument otevřete z panelu akcí zaúčtovaného dokladu nebo ze seznamu <strong>Elektronické dokumenty</strong>. Na kartě sledujete:</p>
+<ul>
+<li><strong>Stav</strong> dokumentu v Business Central - <em>Probíhá</em>, <em>Zpracovaný</em>, <em>Chyba</em>.</li>
+<li>Stav vůči službě v informačním panelu - například <em>Exportováno</em>, <em>Odesláno</em>, <em>Schváleno</em>, <em>Chyba odeslání</em>.</li>
+<li><strong>Protokoly dokladu</strong> (vznik XML a odeslání) a <strong>Protokoly integrace</strong> (komunikace se službou Flowis).</li>
+</ul>
+<p><img src="media/sk-efaktura-edocument.png" alt="Karta elektronického dokumentu" title="Karta elektronického dokumentu"></p>
+<p>Potvrzení o doručení se načítá automaticky frontou úloh. Ručně jej můžete načíst akcí <strong>Získat schválení</strong>.</p>
+<p>Pokud na zaúčtovaném dokladu spustíte znovu odeslání a doklad již byl úspěšně odeslán, systém jej podruhé neodešle a zobrazí upozornění.</p>
+<h2 id="zálohy">Zálohy</h2>
+<ul>
+<li>Zálohový daňový doklad se vytvoří a odešle po zaúčtování platby zálohy (při zapnutém automatickém účtování DPH). Pokud automatické účtování nepoužíváte, zaúčtujte daňový doklad ručně.</li>
+<li>Konečná faktura s odpočtem záloh se odešle po zaúčtování prodejní faktury s připojenými zálohami. XML obsahuje odkaz na zálohové daňové doklady.</li>
+<li>Dobropis zálohy vytvořte na položkách prodejní zálohové faktury akcí <strong>Účtovat daňový dobropis</strong>.</li>
+</ul>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Funkce <strong>Uzavřít zálohu</strong> elektronické dokumenty nepodporuje, pro dobropis zálohy ji nepoužívejte. Nákupní zálohy a vrácení přeplatku nákupní zálohy nejsou podporovány.</p>
+</div>
+<h2 id="datum-vystavení-e-faktury">Datum vystavení e-faktury</h2>
+<p>Finanční správa SR požaduje, aby datum vystavení elektronické faktury odpovídalo dni jejího odeslání.</p>
+<ul>
+<li><strong>Daňový doklad k přijaté platbě a dobropis k záloze</strong> - datum vystavení v XML je vždy den odeslání. Datum zdanitelného plnění ani datum zaúčtování se nemění.</li>
+<li><strong>Faktury a dobropisy</strong> - řídí se nastavením <strong>Datum vystavení prodejní faktury</strong> (datum dokumentu, nebo datum odeslání).</li>
+<li>Skutečně odeslané datum vidíte na elektronickém dokumentu v poli <strong>Datum vystavení odeslaného dokladu</strong>. Pokud se liší od dne odeslání, zobrazí se na dokumentu varování. Varování odeslání neblokuje.</li>
+</ul>
+<h2 id="samofakturace">Samofakturace</h2>
+<p>Od Business Central verze 29 lze odesílat samofakturační doklady. Samofakturační fakturu vytvoříte jako nákupní fakturu u dodavatele se zapnutou smlouvou o samofakturaci, dobropis jako nákupní dobropis (ručně nebo akcí <strong>Opravit</strong>). Typ dokladu (389, resp. 261) se doplní automaticky.</p>
+<p>U dobropisu vždy uveďte odkaz na původní samofakturační fakturu. Dodavatel musí mít u svého e-poštára aktivní příjem samofakturačních dokladů.</p>
+<h2 id="příjem-dokladů">Příjem dokladů</h2>
+<p>Přijaté doklady se stahují ze služby Flowis automaticky v nastaveném intervalu, nebo ručně akcí <strong>Přijmout</strong> na službě elektronických dokumentů. Najdete je v seznamu <strong>Elektronické dokumenty</strong> (filtr <strong>Vstupní</strong>).</p>
+<p>Další zpracování probíhá standardně podle nastavení služby a karty dodavatele - z elektronického dokumentu se vytvoří nákupní faktura nebo se doklad spáruje s nákupní objednávkou. Postup najdete v článku <a href="https://learn.microsoft.com/cs-cz/dynamics365/business-central/finance-how-use-edocuments-purchase">Použití elektronických dokumentů v nákupu</a>.</p>
+<ul>
+<li><strong>Neznámý dodavatel</strong> - dodavatel se hledá podle čísla dodavatele uvedeného v XML, GLN a IČ DPH (pole <strong>DIČ</strong>). Jen pokud XML neobsahuje IČ DPH ani GLN, hledá se podle IBAN, telefonu a nakonec názvu a adresy. IČO se při hledání nepoužívá. Pokud dodavatel neexistuje, systém jej nezaloží. Založte kartu dodavatele s IČ DPH podle faktury a na elektronickém dokumentu spusťte akci <strong>Znovu zpracovat dokument</strong>.</li>
+<li><strong>Řádky bez zboží</strong> - účet se hledá nejprve v <strong>Mapování textu na účet</strong> pro daného dodavatele, pak v mapování bez dodavatele a nakonec se použije výchozí účet MD z Nastavení nákupů a závazků (u dobropisů a záporných řádků účet Dal).</li>
+<li><strong>Párování s objednávkou</strong> - řádek zboží lze spárovat jen s množstvím, které je přijato a dosud nefakturováno. Příjemku proto zaúčtujte před párováním.</li>
+</ul>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Elektronicky nelze přijímat daňové doklady k přijaté platbě a samofakturační doklady. Jejich příjem kontrolujte přímo v portálu e-poštára.</p>
+</div>
+<h2 id="řešení-problémů">Řešení problémů</h2>
+<p>Při <strong>chybě exportu</strong> se XML nevytvořilo - příčinou je téměř vždy chybějící údaj v nastavení nebo kmenových datech (detail v Chybových zprávách a Protokolech dokladu). Při <strong>chybě odeslání</strong> XML vzniklo, ale služba Flowis nebo síť Peppol jej odmítla (detail v Protokolech integrace).</p>
+<p>Zaúčtovaný doklad nestornujte. Opravte příčinu, na kartě elektronického dokumentu spusťte akci <strong>Znovu vytvořit dokument</strong> a poté akci <strong>Odeslat dokument</strong> (workflow se při opětovném vytvoření nespouští).</p>
+<p>Pokud z chybové zprávy není zřejmé, který údaj chybí, stáhněte XML z Protokolů dokladu a zkontrolujte jej ve validátoru Peppol (např. <a href="https://epostak.sk/peppol-validator">https://epostak.sk/peppol-validator</a>).</p>
+<table>
+<thead>
+<tr>
+<th>Příznak</th>
+<th>Řešení</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Elektronický dokument po zaúčtování nevznikl</td>
+<td>Zkontrolujte profil odesílání zákazníka, přepínač <strong>Neodesílat SK eFakturu</strong> na dokladu a filtr v Nastavení financí.</td>
+</tr>
+<tr>
+<td>Chybí kategorie daně nebo důvod osvobození</td>
+<td>Doplňte <strong>Kategorii daně</strong> a <strong>Doložku DPH</strong> v Nastavení účtování DPH.</td>
+</tr>
+<tr>
+<td>V XML je neplatný kód měrné jednotky</td>
+<td>Doplňte <strong>Mezinárodní standardní kód</strong> u měrné jednotky.</td>
+</tr>
+<tr>
+<td>Příjemce nenalezen v síti Peppol</td>
+<td>Zkontrolujte <strong>Daňové IČ</strong> zákazníka (10 číslic bez prefixu SK), případně zapněte záložní doručení e-mailem.</td>
+</tr>
+<tr>
+<td>Chyba kvůli prázdným kontaktním údajům</td>
+<td>Vyplňte e-mail, telefon a kontaktní osobu v Informacích o společnosti.</td>
+</tr>
+<tr>
+<td>Ověření připojení selže nebo vrací 403</td>
+<td>Zkontrolujte, že ID účtu a přihlašovací údaje patří ke zvolenému prostředí (test/produkce) a k DIČ společnosti. Pak použijte <strong>Obnovit přístupový token</strong> a <strong>Ověřit připojení</strong>.</td>
+</tr>
+<tr>
+<td>422 invalid_xml po aktualizaci</td>
+<td>Aktualizujte definice výměny dat akcí <strong>Importovat konfiguraci</strong>.</td>
+</tr>
+<tr>
+<td>Fronta úloh pro odeslání nebo příjem končí chybou</td>
+<td>Úlohy musí běžet pod uživatelem s odpovídající licencí a oprávněními.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="omezení">Omezení</h2>
+<ul>
+<li>Přílohy e-faktury mohou být pouze ve formátu PDF, XLSX, CSV, PNG, JPEG nebo ODS. Celková velikost XML nesmí překročit 2 MB (přílohy cca do 1,4 MB).</li>
+<li>Samostatný textový řádek nelze odeslat jako řádek faktury. Textové řádky lze přenést do poznámky sousední položky (pole <strong>Sloučit poznámky k řádkům</strong> v Nastavení E-Postar Flowis).</li>
+<li>Řádky se stejným zbožím se v XML sloučí do jednoho řádku.</li>
+<li>Dávkový export není v síti Peppol podporován. Pro odložené odeslání upravte workflow tak, aby doklad pouze exportoval, a doklad pak odešlete ručně akcí <strong>Odeslat dokument</strong> na kartě elektronického dokumentu.</li>
+</ul>
+<h2 id="viz-také">Viz také</h2>
+<p><a href="sk-efaktura-setup.html">SK eFaktura - nastavení</a><br>
+<a href="sk-legislative-pack.html">SK Legislative Pack</a><br>
+<a href="solutions.html">ARICOMA Řešení</a><br>
+<a href="https://learn.microsoft.com/cs-cz/dynamics365/business-central/finance-edocuments-overview">Elektronické dokumenty - přehled (Microsoft Learn)</a></p>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                  <li>
+                    <a href="https://github.com/ARICOMA-D365BC/AC-IB-dynamics365smb-docs.cs-cz/blob/master/business-central/Solutions/sk-efaktura.md/#L1" class="contribution-link">Vylep&#353;it dokument</a>
+                  </li>
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>V t&#233;to sekci</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top">Zpět na začátek</a>
+            </span>
+            
+            <span><a href="https://www.aricoma.com/docs/en-us/dynamics365/business-central/Solutions/solutions.html"><strong>ENGLISH</strong><strong>/</strong><a href="https://www.aricoma.com/docs/cs-cz/dynamics365/business-central/Solutions/solutions.html"><strong>CZECH</strong></a></a></span>
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

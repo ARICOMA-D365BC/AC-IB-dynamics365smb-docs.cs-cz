@@ -1,0 +1,262 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>ARICOMA SOLUTIONS - SK eFaktura - Nastaven&#237; </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="ARICOMA SOLUTIONS - SK eFaktura - Nastaven&#237; ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../TOC.html">
+    <meta property="docfx:tocrel" content="TOC.html">
+    
+    
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html">
+                <img id="logo" class="png" src="../logo.png" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="">
+<h1 id="sk-efaktura---nastavení">SK eFaktura - nastavení</h1>
+
+<blockquote>
+<p>Aktualizace 23.12.2026</p>
+</blockquote>
+<p>Tato stránka popisuje nastavení, která jsou nutná pro odesílání a příjem elektronických faktur podle slovenské legislativy. Postup práce s doklady najdete na stránce <a href="sk-efaktura.html">SK eFaktura</a>.</p>
+<h2 id="předpoklady">Předpoklady</h2>
+<ul>
+<li>Business Central verze 28 nebo 29 s modulem <strong>E-Documents</strong> a nainstalovaným rozšířením SK Legislative Pack.</li>
+<li>Účet u e-poštára <strong>Flowis</strong> - pro testování v testovacím prostředí (registrace na <a href="https://test.postarflowis.sk/register">https://test.postarflowis.sk/register</a>), pro ostrý provoz v produkčním prostředí. Do produkce se registrujte přes <a href="https://vpds.financnasprava.sk/vyber-certifikovaneho-poskytovatela?id=121">výběr certifikovaného poskytovatele doručovací služby</a> na portálu Finanční správy SR. Postup registrace popisuje <a href="https://postarflowis.sk/wp-content/uploads/2026/06/Flowis_pouzivatelska-prirucka.pdf">uživatelská příručka Flowis</a>.</li>
+<li>V portálu Flowis vytvořený API klíč (doporučujeme typ ověření OAuth2) - získáte <strong>ID účtu</strong>, <strong>ID klienta</strong> a <strong>Tajný kód klienta</strong>.</li>
+</ul>
+<div class="WARNING">
+<h5>Warning</h5>
+<p>Testovací databáze často obsahují skutečné zákazníky a dodavatele. Při testování nikdy neodesílejte doklady na DIČ skutečných obchodních partnerů - doklad by mohl být doručen do jejich ostrého prostředí. Testujte pouze mezi společnostmi, jejichž DIČ máte pod kontrolou (například dvě testovací společnosti zaregistrované v testovacím prostředí Flowis).</p>
+</div>
+<h2 id="povolení-komunikace-rozšíření">Povolení komunikace rozšíření</h2>
+<ol>
+<li>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Správa rozšíření</strong> a poté vyberte související odkaz.</li>
+<li>Vyberte rozšíření <strong>SK Legislative Pack</strong> a otevřete jeho detail.</li>
+<li>Zapněte přepínač <strong>Povolit požadavky HttpClient</strong>.</li>
+</ol>
+<div class="NOTE">
+<h5>Note</h5>
+<p>V prostředí sandbox je nutné přepínač po každé aktualizaci zapnout znovu.</p>
+</div>
+<h2 id="služba-elektronických-dokumentů">Služba elektronických dokumentů</h2>
+<ol>
+<li>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Služby elektronických dokumentů</strong> a poté vyberte související odkaz.</li>
+<li>Vytvořte novou službu (například FLOWIS) a v poli <strong>Formát dokumentu</strong> zvolte <strong>Výměna dat</strong>. Při volbě formátu PEPPOL BIS 3 by se nepoužila slovenská specifika.</li>
+<li>Spusťte akci <strong>Nastavení integrace servisu</strong>. Otevře se stránka <strong>Nastavení E-Postar Flowis</strong>.</li>
+<li>V poli <strong>Prostředí</strong> zvolte testovací nebo produkční prostředí a vyplňte <strong>ID účtu</strong> a přihlašovací údaje z portálu Flowis.</li>
+<li>Spusťte akci <strong>Ověřit připojení</strong>. V případě potřeby lze přístupový token obnovit akcí <strong>Obnovit přístupový token</strong>.</li>
+<li>Spusťte akci <strong>Importovat konfiguraci</strong>. Akce připraví definice výměny dat a seznam podporovaných dokladů pro slovenskou e-fakturaci a vypne na službě <strong>Automatické zpracování</strong> přijatých dokladů.</li>
+<li>Spusťte akci <strong>Vytvořit periodický záznam ve frontě úloh pro kontrolu schválení</strong>, aby se stav odeslaných dokladů ověřoval automaticky.</li>
+</ol>
+<p><img src="media/sk-efaktura-service.png" alt="Služba elektronických dokumentů" title="Služba elektronických dokumentů FLOWIS"></p>
+<p>Na stránce Nastavení E-Postar Flowis můžete dále nastavit:</p>
+<table>
+<thead>
+<tr>
+<th>Pole</th>
+<th>Popis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Odeslat e-mail jako záložní možnost</strong></td>
+<td>Pokud příjemce není dostupný v síti Peppol, Flowis doručí doklad e-mailem na adresu z karty zákazníka.</td>
+</tr>
+<tr>
+<td><strong>Datum vystavení prodejní faktury</strong></td>
+<td><em>Datum dokumentu</em> - v XML se použije datum dokladu z BC. <em>Datum odeslání</em> - v XML se použije den odeslání. Podrobnosti viz <a href="sk-efaktura.html">SK eFaktura</a>, kapitola Datum vystavení e-faktury.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="media/sk-efaktura-flowis-setup.png" alt="Nastavení E-Postar Flowis" title="Nastavení E-Postar Flowis"></p>
+<p>Na stejné stránce lze nastavit přenos textových řádků dokladu do poznámek v XML (pole <strong>Sloučit poznámky k řádkům</strong> a <strong>Umístění poznámky k řádku</strong>).</p>
+<div class="IMPORTANT">
+<h5>Important</h5>
+<p>Příjem dokladů je podporován pouze ve <strong>verzi 1.0</strong> procesu importu. Po každé aktualizaci Business Central zkontrolujte, že je na službě stále nastavena verze 1.0 (pole může být nutné zobrazit přes přizpůsobení stránky). Zkontrolujte také seznam <strong>Podporované typy zdrojových dokumentů</strong> - aktualizace může doplnit typy dokladů, které slovenská e-fakturace nepodporuje, a ty je třeba odebrat.</p>
+</div>
+<p>Pokud upravíte definice výměny dat a chcete znovu použít akci Importovat konfiguraci, nejprve upravené definice smažte (případně si je zálohujte). Import přepíše definice do výchozího stavu.</p>
+<h2 id="workflow-a-profil-odesílání">Workflow a profil odesílání</h2>
+<ol>
+<li>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Workflow</strong> a poté vyberte související odkaz.</li>
+<li>Spusťte akci <strong>Nové workflow ze šablony</strong> a vyberte šablonu pro elektronický dokument <strong>Odeslat jedné službě</strong>. Pokud šablonu nevidíte, na stránce Šablony workflow spusťte akci <strong>Obnovit šablony Microsoft</strong>.</li>
+<li>V odezvě vyberte vytvořenou službu (například FLOWIS) a workflow zapněte přepínačem <strong>Povoleno</strong>.</li>
+<li>Otevřete <strong>Profily odesílání dokladů</strong> a vytvořte profil, ve kterém je <strong>Tiskárna</strong>, <strong>E-mail</strong> a <strong>Disk</strong> nastaveno na <em>Ne</em> a <strong>Elektronický doklad</strong> na hodnotu <em>Workflow elektronického dokladu</em>. V poli <strong>Workflow elektronického dokladu</strong> vyberte workflow z předchozího kroku.</li>
+<li>Pokud převažují tuzemští zákazníci, nastavte profil jako <strong>Výchozí</strong>. Pro zákazníky, kterým se e-faktura neodesílá, vytvořte druhý profil bez elektronického dokladu a přiřaďte jej na jejich kartu.</li>
+</ol>
+<p>Další informace o workflow a profilech odesílání najdete v článku <a href="https://learn.microsoft.com/cs-cz/dynamics365/business-central/finance-how-setup-edocuments">Nastavení elektronických dokumentů</a>.</p>
+<h2 id="nastavení-financí">Nastavení financí</h2>
+<ol>
+<li>Vyberte ikonu <img src="media/ui-search/search_small.png" alt="Žárovky, která otevře funkci Řekněte mi" title="Řekněte mi, co chcete dělat">, zadejte <strong>Nastavení financí</strong> a poté vyberte související odkaz.</li>
+<li>Zapněte přepínač <strong>Povinná SK eFaktura</strong>.</li>
+<li>Volitelně nastavte filtr zákazníků, pro které se e-faktura vytváří (například <strong>Kód země/oblasti</strong> = SK). Doklady zákazníků mimo filtr se do e-fakturace nezahrnou.</li>
+</ol>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Filtr může nechtěně vyřadit i zákazníky, kteří e-fakturu dostávat mají (například zahraniční plátce DPH registrované na Slovensku nebo subjekty bez DIČ). Pokud žádná omezení nepotřebujete, nechte filtr prázdný a jednotlivé doklady vyřazujte přepínačem přímo na dokladu.</p>
+</div>
+<h2 id="kmenová-data">Kmenová data</h2>
+<p>Pro vytvoření platného XML ve formátu Peppol BIS Billing 3.0 zkontrolujte tato data:</p>
+<table>
+<thead>
+<tr>
+<th>Kde</th>
+<th>Co nastavit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Informace o společnosti, zákazníci, dodavatelé</td>
+<td><strong>DIČ</strong> = IČ DPH s prefixem SK (např. SK2120705829), <strong>Daňové IČ</strong> = slovenské DIČ, 10 číslic bez prefixu a mezer (např. 2120705829), <strong>IČO</strong> = 8 číslic. Z Daňového IČ se skládá Peppol ID ve tvaru 0245:DIČ.</td>
+</tr>
+<tr>
+<td>Informace o společnosti</td>
+<td>Vyplněný e-mail, telefon a kontaktní osoba, bankovní účet a adresa.</td>
+</tr>
+<tr>
+<td>Zákazníci</td>
+<td>Vyplněný e-mail (používá se pro záložní doručení e-mailem).</td>
+</tr>
+<tr>
+<td>Země/oblasti</td>
+<td>Pro Slovensko <strong>Schéma DPH</strong> 0245, <strong>Kód ISO</strong> SK a <strong>Číselný kód ISO</strong> 703.</td>
+</tr>
+<tr>
+<td>Nastavení účtování DPH</td>
+<td>U každé kombinace vyplněná <strong>Kategorie daně</strong>: S (sazby 23 %, 19 %, 5 %), AE (přenesení daňové povinnosti), K (dodání do EU), G (vývoz), E (osvobozeno), O (mimo předmět daně). U kategorií AE, K, G, E a O přiřaďte <strong>Doložku DPH</strong> s důvodem osvobození. Kód Z se na Slovensku nepoužívá.</td>
+</tr>
+<tr>
+<td>Způsoby platby</td>
+<td>Kód Peppol podle číselníku <a href="https://docs.peppol.eu/poacc/billing/3.0/codelist/UNCL4461/">UNCL4461</a> - např. 30 bankovní převod, 49 inkaso, 59 SEPA inkaso.</td>
+</tr>
+<tr>
+<td>Měrné jednotky</td>
+<td><strong>Mezinárodní standardní kód</strong> podle číselníku <a href="https://docs.peppol.eu/poacc/billing/3.0/codelist/UNECERec20/">UN/ECE Rec. 20</a> - např. H87 nebo EA pro kusy.</td>
+</tr>
+</tbody>
+</table>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Pole GLN na kartě zákazníka a přepínač Použít GLN v elektronických dokumentech se pro SK eFakturu nepoužívají.</p>
+</div>
+<h2 id="příjem-dokladů">Příjem dokladů</h2>
+<p>Chování při příjmu se nastavuje na kartě služby elektronických dokumentů na záložce <strong>Importování</strong> (automatický import a jeho interval, automatické zpracování, ověření přijímající společnosti, hledání zboží a účtů). Popis jednotlivých polí najdete v článku <a href="https://learn.microsoft.com/cs-cz/dynamics365/business-central/finance-how-setup-edocuments">Nastavení elektronických dokumentů</a>.</p>
+<p>Doporučujeme:</p>
+<ul>
+<li>Na stránce <strong>Nastavení nákupů a závazků</strong> vyplnit výchozí účet MD pro řádky neobsahující zboží a pro dobropisy a záporné řádky také účet Dal. Bez nich se nákupní doklad z řádků bez zboží nevytvoří.</li>
+<li>Na kartě dodavatele zkontrolovat pole <strong>Přijmout e-dokument do</strong>. Výchozí hodnota je <em>Nákupní objednávka</em>, proto dodavatele služeb a režie přepněte na <em>Nákupní faktura</em>. Pro nákup zboží na objednávku ponechte <em>Nákupní objednávka</em>.</li>
+<li>Na začátku provozu nechat <strong>Automatické zpracování</strong> vypnuté (tak je nastaveno po akci Importovat konfiguraci). Účetní přijatý elektronický dokument zkontroluje a nákupní doklad vytvoří akcí <strong>Znovu zpracovat dokument</strong>.</li>
+</ul>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Čas a interval automatického importu nastavte v polích <strong>Čas zahájení importu</strong> a <strong>Minuty mezi spuštěními</strong>, která se zobrazí po zapnutí <strong>Automatického importu</strong>. Pole Počáteční čas dávky patří k dávkovému exportu, který se pro SK eFakturu nepoužívá.</p>
+</div>
+<h2 id="samofakturace">Samofakturace</h2>
+<p>Samofakturace je podporována od Business Central verze 29 a pouze pro odesílání.</p>
+<ol>
+<li>Pokud je služba již nastavená, spusťte na stránce Nastavení E-Postar Flowis znovu akci <strong>Importovat konfiguraci</strong>, aby se načetla definice pro samofakturaci.</li>
+<li>Na kartě dodavatele zapněte <strong>Smlouva o samofakturaci</strong> a vyplňte číselnou řadu v poli <strong>Č. faktur samofakturace</strong>.</li>
+<li>Na kartě dodavatele i v Informacích o společnosti otevřete <strong>Účast na službě pro e-dokumenty</strong>, vyberte službu FLOWIS a jako <strong>Identifikátor účastníka</strong> zadejte Daňové IČ (dodavatele, resp. vaší společnosti).</li>
+<li>Ve <strong>Výběru sestav - nákup</strong> zkontrolujte sestavu pro použití <em>Faktura samoobslužného vyúčtování</em> se zapnutým <strong>Použít pro přílohu e-mailu</strong>.</li>
+</ol>
+<h2 id="oprávnění">Oprávnění</h2>
+<p>Oprávnění pro e-fakturaci jsou součástí sad oprávnění SK Legislative Pack. Přehled sad najdete na stránce <a href="sk-legislative-pack.html">SK Legislative Pack</a>.</p>
+<h2 id="viz-také">Viz také</h2>
+<p><a href="sk-efaktura.html">SK eFaktura</a><br>
+<a href="sk-legislative-pack.html">SK Legislative Pack</a><br>
+<a href="solutions.html">ARICOMA Řešení</a><br>
+<a href="https://learn.microsoft.com/cs-cz/dynamics365/business-central/finance-how-setup-edocuments">Nastavení elektronických dokumentů (Microsoft Learn)</a></p>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                  <li>
+                    <a href="https://github.com/ARICOMA-D365BC/AC-IB-dynamics365smb-docs.cs-cz/blob/master/business-central/Solutions/sk-efaktura-setup.md/#L1" class="contribution-link">Vylep&#353;it dokument</a>
+                  </li>
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>V t&#233;to sekci</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top">Zpět na začátek</a>
+            </span>
+            
+            <span><a href="https://www.aricoma.com/docs/en-us/dynamics365/business-central/Solutions/solutions.html"><strong>ENGLISH</strong><strong>/</strong><a href="https://www.aricoma.com/docs/cs-cz/dynamics365/business-central/Solutions/solutions.html"><strong>CZECH</strong></a></a></span>
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>
