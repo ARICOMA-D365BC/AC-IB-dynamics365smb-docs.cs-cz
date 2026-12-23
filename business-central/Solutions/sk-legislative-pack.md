@@ -36,7 +36,7 @@ ms.search.keywords: Slovak, localization, SK Fiscal Printers Integration
 
 > [!IMPORTANT] 
 > Aby se uživatelé nedostali do problémů s používáním Business Central, jakmile aktivujete funkcionalitu modulu, nejprve nastavte oprávnění k funkcionalitě.
->S instalací modulu máte k dispozici následující Sady oprávnění: 
+>S instalací modulu máte k dispozici následující Sady oprávnění:  
     |Název sady|Popis|
     |-|-|
     | SK LOC. - READ_ACQ | Pouze čtení; doplněna i do "D365 READ"|
@@ -45,5 +45,3 @@ ms.search.keywords: Slovak, localization, SK Fiscal Printers Integration
 ## Viz také
 
 [ARICOMA Řešení](solutions.md)  
-[Financial Pack](finance-pack.md)  
-[Productivity Pack](productivity-pack.md)
