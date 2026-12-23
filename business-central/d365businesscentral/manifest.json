@@ -5838,7 +5838,7 @@
           "hash": "lNIT5uWsC/N9elehqwmrhn4pDeURX8az237eEYZu2AA="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -5859,7 +5859,7 @@
       "output": {
         ".html": {
           "relative_path": "Solutions/TOC.html",
-          "hash": "BgZi+6faiuZ2rilNbSAKb7opXvowjh+/1fNd5PBgI/0="
+          "hash": "gII9RE54yMPLep9tm/YYEShY0NEwknNw3+3nV0nlZ18="
         }
       },
       "is_incremental": false,
@@ -5913,7 +5913,7 @@
           "hash": "J51ssLKUBfAbcKt5yGhagnYsgNIeJ6MJRRj1+cFjsHM="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -5928,7 +5928,7 @@
           "hash": "jhbVIw8p2ibLtK4C2Dblxoy1qI12ZImM87hhtHr0rHE="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -5952,7 +5952,7 @@
           "hash": "eE6XSM+IcqRFhYHpUAkEWh22OkPMaZ6N0D3CiHnmGp0="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -5976,7 +5976,7 @@
           "hash": "WZTT2NDrPogRj+kL8IQc2obpQUWKYx3XUK+MWJ5jXA0="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -5988,7 +5988,7 @@
           "hash": "MefaSSjmvMuawk3rwVWGlNCttboZWOqconPOSLzNG9Q="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -6144,7 +6144,7 @@
           "hash": "xAPUhLxrv/yh9reyz1w/yxyVfEqqbBOa9lZ0uyHO8oI="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -6228,7 +6228,7 @@
           "hash": "zo1O32jS5cUx2U6LRQZyUxzTX0rMiLgRlPm276Gvg3o="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -6240,7 +6240,7 @@
           "hash": "Hxzo8k7l5T90c9Rrk0fbE1sCdq3b9W6EVl+7GN6MD5g="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -6288,7 +6288,7 @@
           "hash": "iK5L5R2iNLyjjFARf1x9vsNowJU3adfX6qf4CMlhuIs="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -6300,7 +6300,7 @@
           "hash": "p90j6l04Zjng8gBub7DFFFSznNkvHQmp4GRz9yVDbXw="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -9760,7 +9760,7 @@
           "hash": "tmu60intT+gWSnKRHkym0pggOz7JtmnhjQuv2LR/YXk="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -9772,7 +9772,7 @@
           "hash": "KKYvOnbiv86htBI4edHXqII93daFnIkG1O+yUqBwKJs="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -9883,7 +9883,7 @@
           "hash": "iLy8Zhls2TtUOrEIJeh4bIyQBF5CtGLi1Dul9CLFOvA="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -9922,7 +9922,7 @@
           "hash": "Vba1+MrF4lAzJ44taVXpLwCNIRjN71bT5oJlLct4wLQ="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -9934,7 +9934,7 @@
           "hash": "MTWskNiHA6EJ9q+Dj18CJPaKCR/vDgUXiynCMAAeSew="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -9958,7 +9958,7 @@
           "hash": "tKhfaq/Mbbkspqhq6c+SdKtTOBugGYyxcKyOc6e3tGc="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -9970,7 +9970,7 @@
           "hash": "WATsSfNuaGP/MKzkiH85/cVPgv9Y/g+Pku7wR09Whys="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -9982,7 +9982,7 @@
           "hash": "LSgVEoDpi4QDFO8XGSe3Y7i+clb0Cnzt+chL9XDTw6M="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -9994,7 +9994,7 @@
           "hash": "YQMJnp02pD446wvtrwM7ms8LbzHo/blvK4/bei2fU4c="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10006,7 +10006,7 @@
           "hash": "X+Sk3OWy0x+8a/7RUgabbQrjtaedjETOn6gzvICWJhk="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10018,7 +10018,7 @@
           "hash": "HEjdhgwkWkqzd6aIWX7yZ5kp+McFvYPsx2+qslJxNOE="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10030,7 +10030,7 @@
           "hash": "E667uy8CuR5Jm1EQsPnQiIP2cBkMJQ56vEvQ+h/zLhc="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10042,7 +10042,7 @@
           "hash": "iaAwvJIiu96i1XiNAQsDuCT2wCz7N7/Z89YZvGF8UFQ="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10054,7 +10054,7 @@
           "hash": "+XflGCICpVy02qOfW+/ZExxQyoGXxIc9X169r+9XP6k="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10066,7 +10066,7 @@
           "hash": "smsXLpk3VOUGwYpG1zxyQkixV2gKgongiTFK4JApTIE="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10138,7 +10138,7 @@
           "hash": "PjXcRbZ9XVxL7Pwq1SBZuqL7GRTo8qbIBIV/VRm+j44="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10150,7 +10150,7 @@
           "hash": "gshckkvDKvUjibLw4FTYouG9AgE6PNDiZZf3p9Y9k54="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10162,7 +10162,7 @@
           "hash": "5uZENph5gJWN8bB+Yxz24TRDvTPwfNBuMQeQLBBYEzU="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10201,7 +10201,7 @@
           "hash": "g8PI+6VrdPeYq9yUHJwxIVwI1MgeY88ML+89zR72R4A="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10213,7 +10213,7 @@
           "hash": "+4OwLOzJzGqk5rUinLBY1gsNcmmuRkLYXTHD9RIReUU="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10225,7 +10225,7 @@
           "hash": "f2CSw+vtjxLthELKciKlWeTO1WqRV6FELykFYuC8pwA="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10237,7 +10237,7 @@
           "hash": "bIPcN1LhGEo9gLguzX8HkwfAe4wSrw8rbsRQrDr8fdY="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10249,7 +10249,7 @@
           "hash": "aSkdqvAkNJ4UYO2IDXEYB+PAygW8zeyNf+SMs1aOyDI="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10261,7 +10261,7 @@
           "hash": "Nq1xhVs9iz+jj2qoGsYVlBVH3VObgBMtx//N56c0nag="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10273,7 +10273,7 @@
           "hash": "lSHjbNOu72DxZJDx3Qx1V9NRJwhOGnNuotpgDUtFi7Q="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10285,7 +10285,7 @@
           "hash": "4aLYT3KqYsfBqQB7tDRku0RIkyoWDkwb8sYVPEJgKKE="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10297,7 +10297,7 @@
           "hash": "/fOIm8JfajnC4KeRPIP4MoBQYnNdeljTRcQB24CBAww="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -10333,7 +10333,7 @@
           "hash": "BqLLz7KL9p6XKExiRtuaHEu40+IoTDeng2CdCt4+/6c="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10345,7 +10345,7 @@
           "hash": "2tUVujp6wzLTYszU2vFwKq+T9vAhFxCvx4EAa+a0dk0="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10405,7 +10405,7 @@
           "hash": "3LnqoJX8VuQgyboJBByJuRqbQQXooohEPSRgYJdxIJ4="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -10417,7 +10417,7 @@
           "hash": "ugEidEZ1e5hj0Rwi5PpE6RjbzbCBUZGGRL1vHi8Dqcc="
         }
       },
-      "is_incremental": true,
+      "is_incremental": false,
       "version": ""
     },
     {
@@ -14885,6 +14885,17 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "d365businesscentral/Solutions/media/attribut-tool-synchro.png",
+      "output": {
+        "resource": {
+          "relative_path": "d365businesscentral/Solutions/media/attribut-tool-synchro.png"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "d365businesscentral/Solutions/media/bb_parcel_body.png",
       "output": {
         "resource": {
@@ -16458,6 +16469,50 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "d365businesscentral/Solutions/media/sk-efaktura-edocument.png",
+      "output": {
+        "resource": {
+          "relative_path": "d365businesscentral/Solutions/media/sk-efaktura-edocument.png"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "d365businesscentral/Solutions/media/sk-efaktura-flowis-setup.png",
+      "output": {
+        "resource": {
+          "relative_path": "d365businesscentral/Solutions/media/sk-efaktura-flowis-setup.png"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "d365businesscentral/Solutions/media/sk-efaktura-sales-invoice.png",
+      "output": {
+        "resource": {
+          "relative_path": "d365businesscentral/Solutions/media/sk-efaktura-sales-invoice.png"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "d365businesscentral/Solutions/media/sk-efaktura-service.png",
+      "output": {
+        "resource": {
+          "relative_path": "d365businesscentral/Solutions/media/sk-efaktura-service.png"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "d365businesscentral/Solutions/media/sk-intrastat.png",
       "output": {
         "resource": {
@@ -17499,7 +17554,7 @@
           "hash": "mN8x4j2Ih6dlGRi2DeS1h7fEDr5kodWsbwGLahwG59w="
         }
       },
-      "is_incremental": false,
+      "is_incremental": true,
       "version": ""
     },
     {
@@ -17597,7 +17652,7 @@
           "can_incremental": true,
           "incrementalPhase": "build",
           "total_file_count": 418,
-          "skipped_file_count": 412
+          "skipped_file_count": 418
         },
         "ResourceDocumentProcessor": {
           "can_incremental": false,
