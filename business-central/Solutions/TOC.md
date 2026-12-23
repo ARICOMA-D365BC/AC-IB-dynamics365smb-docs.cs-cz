@@ -76,6 +76,8 @@
 ## [Rozvaha a výkaz zisku ztrát](sk-balance-sheet-income-statement.md)
 ### [Nastavení - Statutární výkazy](sk-balance-sheet-income-statement-setup.md)
 ## [SEPA platby](sk-sepa.md)
+## [SK eFaktura](sk-efaktura.md)
+### [Nastavení - SK eFaktura](sk-efaktura-setup.md)
 ## [SK Integrace s fiskálními tiskárnami](SK-FiscalPrinters-Integration.md)
 ### [Nastavení - SK Integrace s fiskálními tiskárnami](SK-FiscalPrinters-Integration-setup.md)
 ## [Slovenský jazyk pro Business Central](sk-language.md)
